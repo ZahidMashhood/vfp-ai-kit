@@ -1,0 +1,4 @@
+# Copy to the project root as .gitattributes.
+# VFP text twins (.sc2 .vc2 .fr2 .prg ...) are code page 1252 with CRLF line ends, and the binaries must not be
+# touched at all: git stores every file byte for byte, no line-end conversion.
+* -text

@@ -1,0 +1,5 @@
+*.fxp
+*.FXP
+*.err
+*.bak
+.scratch/

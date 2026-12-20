@@ -1,0 +1,27 @@
+# Copy to the project root as .gitignore and adjust.
+
+# the AI's throw-away work (on this drive, not in git)
+.scratch/
+
+# compiled and generated files - remove a line if you deliberately ship them from git
+*.fxp
+*.FXP
+*.err
+*.ERR
+*.bak
+*.BAK
+*.tbk
+*.TBK
+
+# VFP's own per-user files
+foxuser.dbf
+foxuser.fpt
+FOXUSER.DBF
+FOXUSER.FPT
+
+# connection settings with user names and passwords - keep a copy in a password manager
+# <con_settings.dbf>
+# <con_settings.fpt>
+
+# logs and user profiles written by the running application
+logs/
