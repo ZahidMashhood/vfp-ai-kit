@@ -65,9 +65,16 @@ A VFP application usually keeps its connection in a settings file or table
 
 A plain-text password in that file can be read by anyone who can read the
 folder. Encrypting it inside the application (for example with Windows DPAPI
-through `CryptProtectData`, or a library such as foxCryptoNG from VFPX) is
-a good next step — but that is a change to your application, to make and test
-on its own.
+through `CryptProtectData`, or a library such as Christof Wollenhaupt's
+foxCryptoNG, docs/14) is a good next step — but that is a change to your
+application, to make and test on its own.
+
+**Passwords written in the source itself** (a connection string in a `.prg`,
+a password in a form's `Init`) go into git with the first commit, and stay in
+its history even after you delete them. Search before that first commit — by
+hand (`password`, `pwd=`, `uid=`), or with the password scan in
+jefflroberts/vfp-documentation-toolkit (`tools/security/`, Python; docs/14;
+not tried here) — and change any password that was ever in a commit.
 
 ## Rules for the AI (put them in your `CLAUDE.md`)
 

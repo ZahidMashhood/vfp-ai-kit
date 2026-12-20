@@ -11,9 +11,12 @@ community catalogue is **VFPX**: <https://vfpx.github.io/> and
 <https://github.com/VFPX>.
 
 **Checked 2026-12-20** through the GitHub API: each repo exists, is not
-archived, and is the original (forks point to their source); purpose
+archived, and is the original — two exceptions on purpose: VFPX/GoFish and
+VFPX/DynamicForms are forks of Matt Slay's repositories, but the VFPX copies
+are the kept-up ones (312 and 4 commits ahead of their sources); purpose
 confirmed from its README for the less-known ones. "Last change" is the
-repo's last push that day. Run `tools\check-libraries.ps1` to see today's
+repo's last push that day; the whole page re-checked the same day with
+`tools\check-libraries.ps1`, nothing to look at. Run `tools\check-libraries.ps1` to see today's
 state.
 
 ## Before you take a library
@@ -157,6 +160,7 @@ state.
 | project | what it is | licence | last change |
 |---|---|---|---|
 | [GSG-Devs/claude-vfp-skills](https://github.com/GSG-Devs/claude-vfp-skills) | another set of Claude Code skills for VFP: conventions, SQL patterns, form editing, debugging — more general than this kit | MIT | 2026-12 |
+| [jefflroberts/vfp-documentation-toolkit](https://github.com/jefflroberts/vfp-documentation-toolkit) | for an **inherited** application nobody fully remembers: a written method and tools to document every form, class, report, menu and table (a Claude Code skill writes one doc per file), mirror DBF data to SQLite, prove the business rules by reproducing the app's outputs, capture forms and reports as a regression baseline, and decide whether to port; also a scan for passwords in the source before the first commit. Needs Python 3.6+ (standard library only), FoxBin2Prg, VFP 9 + PowerShell for the capture. Young (2 commits); not tried here. This kit is for *maintaining* a live app; that one is for *understanding* or *porting* one — they fit together | MIT | 2026-10 |
 | [FoxDevCommunity/FoxDevStudio](https://github.com/FoxDevCommunity/FoxDevStudio) | a new VFP-style IDE and 64-bit runtime (Rust, Electron) — **early**: no indexes or data binding yet | MIT | 2026-11 |
 | [X-Sharp/XSharpPublic](https://github.com/X-Sharp/XSharpPublic) | X#, a .NET language that compiles much VFP code — the main road for moving VFP code to .NET | Apache-2.0 | 2026-12 |
 

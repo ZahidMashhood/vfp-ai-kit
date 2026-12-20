@@ -2,6 +2,12 @@
 
 **Use an AI coding agent on a real Visual FoxPro 9 application, safely.**
 
+> **First version, December 2026.** Everything here was measured on one large
+> application and one developer's machines; it has not yet been followed by a
+> newcomer on a clean PC. **Tell us where you got stuck** — open an issue with
+> the step, what you saw, and your Windows and VFP versions. Every report
+> makes the kit better for the next person.
+
 This kit is for VFP developers who maintain a working business application and
 want an AI agent (Claude Code, or a similar tool) to help them: read the code,
 fix bugs, edit forms, write SQL, and check its own work.

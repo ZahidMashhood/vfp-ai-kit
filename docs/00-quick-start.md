@@ -47,10 +47,11 @@ reinstall wipes C:; D: survives.
 
 **Check:** `git --version` prints a version.
 
-### Step 4. Thor and FoxBin2Prg (from VFPX)
+### Step 4. Thor and FoxBin2Prg
 
-1. Install **Thor** (VFPX). In VFP: **Thor > Check for updates**, and install
-   **FoxBin2Prg**.
+1. Install **Thor** (VFPX/Thor). In VFP: **Thor > Check for updates**, and
+   install **FoxBin2Prg** (Fernando D. Bozzo, fdbozzo/foxbin2prg; Thor
+   installs it for you).
 2. Tell the kit where `foxbin2prg.prg` is (under Thor's
    `Tools\Components\FoxBin2PRG\`). You need not find it yourself: Step 9's
    check finds it and prints the exact line to paste into PowerShell:
@@ -158,7 +159,9 @@ Work on a **copy** of the source, not the folder users run from:
    git status
    ```
 
-   Read the list. **No passwords, no live data, no `.exe` builds.** Fix
+   Read the list. **No passwords, no live data, no `.exe` builds** — and no
+   password written inside the code (docs/11, "Passwords written in the
+   source"). Fix
    `.gitignore` until it is right, then:
 
    ```

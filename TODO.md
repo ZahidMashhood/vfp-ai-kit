@@ -41,7 +41,10 @@ Framework only: no client, no business application.
 - [ ] Decide: the name of the kit, your GitHub account or an organisation
 - [ ] Check nothing in it names your clients, your servers or your application (a search is in the
       hand-over notes)
-- [ ] Have one other VFP developer follow `docs/01` on a clean machine and report where they got stuck
+- [x] The "first version, tell us where you got stuck" line at the top of the README (2026-12-20)
+- [x] `tools/check-libraries.ps1` on the whole page (2026-12-20): 64 links, nothing to look at
+- [ ] Have one other VFP developer follow `docs/00` on a clean machine and report where they got stuck
+      (or publish with the README line and let the first readers do it)
 - [ ] Commit, push to a new public repository
 
 ## Next versions

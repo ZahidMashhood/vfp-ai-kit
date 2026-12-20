@@ -66,7 +66,7 @@ if (-not $FoxBin2Prg) {
 if ($FoxBin2Prg -and (Test-Path $FoxBin2Prg)) {
    Say OK 'FoxBin2Prg' $FoxBin2Prg
    if (-not $env:VFPKIT_FOXBIN2PRG) { Say INFO '' "tell the tools where it is: setx VFPKIT_FOXBIN2PRG `"$FoxBin2Prg`"" }
-} else { Say MISSING 'FoxBin2Prg' 'not found - install it through Thor (VFPX), then pass -FoxBin2Prg <path> or set VFPKIT_FOXBIN2PRG' }
+} else { Say MISSING 'FoxBin2Prg' 'not found - install it through Thor (VFPX/Thor) or from github.com/fdbozzo/foxbin2prg, then pass -FoxBin2Prg <path> or set VFPKIT_FOXBIN2PRG' }
 
 # 5. SQL Server tools (only if your application uses SQL Server)
 $sqlcmd = FindExe sqlcmd

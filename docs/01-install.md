@@ -38,10 +38,10 @@ even a dead disk costs nothing. See [02-project-layout.md](02-project-layout.md)
   commit, the AI changes files, you read the diff, keep what is right and
   throw away the rest with one click.
 
-## 3. Thor and FoxBin2Prg (from VFPX)
+## 3. Thor (VFPX) and FoxBin2Prg (Fernando D. Bozzo)
 
-- **Thor** — the IDE tool manager (VFPX). Install it, then from Thor's menu
-  install **FoxBin2Prg**.
+- **Thor** — the IDE tool manager (VFPX/Thor). Install it, then from Thor's
+  menu install **FoxBin2Prg** (fdbozzo/foxbin2prg).
 - Convert your project to text once:
   `DO <path>\foxbin2prg.prg WITH "<your project>.pjx", "*"` writes a text twin
   beside each binary file (`.scx` → `.sc2`, `.vcx` → `.vc2`, `.frx` → `.fr2`,

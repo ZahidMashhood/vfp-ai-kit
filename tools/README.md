@@ -57,6 +57,15 @@ On VFP 9 SP2 (7423), Windows 11, PowerShell 5.1, git 2.51, FoxBin2Prg 1.21:
   date and licence, FORK (with its source) for a fork, QUIET for a repo with
   no push since 2018. The first control run caught a fault in the script
   itself (an em dash read in the wrong code page, docs/04).
+  The whole page, 2026-12-20 (in parts, for the 60-an-hour limit): 64 links,
+  nothing to look at; QUIET for 10 finished tools. Forks: a fork is now
+  compared with its source — commits of its own → a note (VFPX/GoFish 312
+  ahead, VFPX/DynamicForms 4), none → FORK. The first fork rule (pushed
+  later than the source) passed the control wrongly; the control itself was
+  wrong too: vfp9/FoxUnit has 3 commits of its own (a Chinese README). New
+  controls RickStrahl/Log4VFP and fdbozzo/VFPRuntimeInstallers → FORK,
+  nothing of its own. One row alone now counts as "1 checked" (it printed
+  " checked": in PowerShell 5.1 a single result is not an array).
 
 - `rdpinfo.prg` on a console session only: `Console`, no folders; its parts
   alone: session name `Console`, client name blank (so blank means the web
