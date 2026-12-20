@@ -26,6 +26,11 @@ That is what this kit holds.
 
 ## Start here — in this order
 
+**New here? Follow [docs/00-quick-start.md](docs/00-quick-start.md)** — one
+afternoon, step by step, from an empty PC (VFP, git, FoxBin2Prg, VS Code or
+Antigravity with Claude Code) to your first AI task, with a check after every
+step. The table below is the full reading list.
+
 | step | read | what you get |
 |---|---|---|
 | 1 | [docs/01-install.md](docs/01-install.md) | the machine: VFP, git, FoxBin2Prg, PowerShell, sqlcmd, the AI agent — and a script that checks them all |

@@ -29,6 +29,10 @@ Framework only: no client, no business application.
       TEMP; Microsoft's client table; detection code (`docs/15`, `tools/rdpinfo.prg`) — added 2026-12-20.
       Still to do: run `rdpinfo.prg` in a Remote Desktop app session and in the web client, and
       record the two results
+- [x] A step-by-step quick start from an empty PC to the first AI task, with a check after every
+      step: prerequisites, VS Code / Antigravity / Cursor with the Claude Code extension, the
+      project under git, templates, first prompts (`docs/00`) — added 2026-12-20. Still to do: a
+      newcomer follows it on a clean PC and we fix every place they got stuck
 
 ## Before publishing
 

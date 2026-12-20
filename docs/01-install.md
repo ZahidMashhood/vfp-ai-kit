@@ -78,8 +78,10 @@ even a dead disk costs nothing. See [02-project-layout.md](02-project-layout.md)
 
 ## 6. The AI agent
 
-- **Claude Code** — the command-line agent, or its extension for VS Code /
-  other editors. Follow the vendor's install page.
+- **Claude Code** — its extension in VS Code, Google Antigravity or Cursor
+  (from the editor's Extensions view; Antigravity and Cursor install from
+  Open VSX), and optionally the `claude` command for a terminal. A paid
+  plan is needed. Step by step: docs/00, Steps 6–7.
 - Any agent that can run PowerShell and edit files will work with this kit;
   the names `CLAUDE.md` and `.claude/skills/` are Claude Code's.
 
