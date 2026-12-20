@@ -45,7 +45,9 @@ Framework only: no client, no business application.
 - [x] `tools/check-libraries.ps1` on the whole page (2026-12-20): 64 links, nothing to look at
 - [ ] Have one other VFP developer follow `docs/00` on a clean machine and report where they got stuck
       (or publish with the README line and let the first readers do it)
-- [ ] Commit, push to a new public repository
+- [x] Commit, push to a new public repository: github.com/ZahidMashhood/vfp-ai-kit, public since
+      2026-12-20 (MIT, Issues on; checked without a login)
+- [ ] Topics on GitHub (About ⚙): visual-foxpro, foxpro, vfp, claude-code, ai-coding
 
 ## Next versions
 
