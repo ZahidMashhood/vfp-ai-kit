@@ -37,7 +37,8 @@ Framework only: no client, no business application.
 ## Before publishing
 
 - [ ] Read every page yourself; correct what is wrong or unclear
-- [ ] Decide: the name of the kit, your GitHub account or an organisation, the name in `LICENSE`
+- [x] The name in `LICENSE`: Zahid Mashhood, TechXah LLP (2026-12-20); commit author Zahid Mashhood
+- [ ] Decide: the name of the kit, your GitHub account or an organisation
 - [ ] Check nothing in it names your clients, your servers or your application (a search is in the
       hand-over notes)
 - [ ] Have one other VFP developer follow `docs/01` on a clean machine and report where they got stuck
