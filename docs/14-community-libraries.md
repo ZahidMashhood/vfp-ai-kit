@@ -40,6 +40,7 @@ state.
 | library | what it does | needs | licence | last change |
 |---|---|---|---|---|
 | [VFPX/nfJson](https://github.com/VFPX/nfJson) | fast JSON read / write: objects, arrays, collections, cursors ↔ JSON | pure VFP | — | 2026-04 |
+| [Irwin1985/JSONFox](https://github.com/Irwin1985/JSONFox) | JSON parser and serializer: objects, cursors ↔ JSON, master-detail, XML; one file, or an app on `_Screen.Json`. For big files read its README first: its own test took over 15 minutes for 8 MB in pure VFP, 93 seconds with its optional DLL | pure VFP (optional C# DLL for speed) | MIT | 2026-10 |
 | [vespina/json](https://github.com/vespina/json) | another JSON parser and helpers in pure VFP | pure VFP | GPL-3.0 | 2026-12 |
 | [VFPX/nfXML](https://github.com/VFPX/nfXML) | parse and write complex XML | pure VFP | — | 2025-04 |
 | [atlopes/csv](https://github.com/atlopes/csv) | CSV import / export done properly: quoted fields, multi-line fields, more than 254 columns, headerless files | pure VFP | Unlicense | 2026-12 |
@@ -164,24 +165,40 @@ state.
 | [FoxDevCommunity/FoxDevStudio](https://github.com/FoxDevCommunity/FoxDevStudio) | a new VFP-style IDE and 64-bit runtime (Rust, Electron) — **early**: no indexes or data binding yet | MIT | 2026-11 |
 | [X-Sharp/XSharpPublic](https://github.com/X-Sharp/XSharpPublic) | X#, a .NET language that compiles much VFP code — the main road for moving VFP code to .NET | Apache-2.0 | 2026-12 |
 
+## New, not tried here
+
+Promising, but too young for the tables above: published or rewritten in
+October–November 2026, hardly any users yet, and only their READMEs were looked at
+for this page. All are by Irwin Rodríguez, MIT, in VFP itself:
+[FoxRemote](https://github.com/Irwin1985/FoxRemote) (one API for SQL Server,
+MySQL, MariaDB, PostgreSQL, Firebird and SQLite through ODBC),
+[FoxQuery](https://github.com/Irwin1985/FoxQuery) (SQL kept in named `.sql`
+files), [VFPStretch](https://github.com/Irwin1985/VFPStretch) (controls
+resize with the form, and a zoom level),
+[FoxStyleSheet](https://github.com/Irwin1985/FoxStyleSheet) (CSS-like form
+themes) and [FoxPack](https://github.com/Irwin1985/FoxPack) (installs VFP
+libraries from GitHub at a fixed version). Used one? Tell us how it went.
+
 ## Commercial tools worth knowing
 
-Not open source, and not on GitHub — listed because many VFP applications use
-them. Check the vendor's own terms before you plan around one.
+Not open source — listed because many VFP applications use them, or because
+they do for money what this kit does by hand. Check the vendor's own terms
+before you plan around one.
 
 | tool | what it does | terms (read 2026-12-20) | latest |
 |---|---|---|---|
 | [FoxyPreviewer](https://www.foxypreviewer.com/p/downloads.html) | report preview and export (PDF, XLS / XLSX, RTF / DOC, HTML, TXT, images), e-mail from the preview, printing options; started once with `DO FOXYPREVIEWER.APP`, then ordinary `REPORT FORM … PREVIEW` | **3.x is paid**: "Just the App - no source code"; without a licence it has all functions but prints a watermark / "Non licensed version". **2.99 is free with source**, but marked deprecated (last file Feb 2021) | 3.00.390, Dec 2026 ([releases](https://files.foxypreviewer.com/releases/)) |
+| [FoxAgent](https://irwinrodriguez.dev/en/products/foxagent/) (Irwin Rodríguez) | an MCP server that connects Claude or another agent to a **running** VFP application; this kit's `run-vfp.ps1` and probes start a hidden VFP instead. Not tried here | **paid**, one-time: 299 € for one machine, 30-day full trial (read 2026-12-21); needs VFP 9 SP2, 64-bit Windows, .NET Framework 4.8 | 2.1.12 |
 
-Notes from the vendor's own pages (not measured here): keep **one**
+Notes on FoxyPreviewer from the vendor's own pages (not measured here): keep **one**
 `FoxyPreviewer.App` on `SET PATH` — an older copy elsewhere on the path can
 win (the same path trap as reports, docs/12); `nRenderMode = 2` is its fix
 for previews cut off on screens scaled above 125 %; several 2026 releases
 changed its temporary folders for Remote Desktop servers (per-session folders,
 clean-up of old ones) — read the changelog if your users work over RDP.
 
-`tools\check-libraries.ps1` checks GitHub links only: check this section by
-hand.
+`tools\check-libraries.ps1` checks the GitHub links in the tables only: check
+this section and "New, not tried here" by hand.
 
 ## Not here
 
